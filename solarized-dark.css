@@ -9,8 +9,6 @@
     --mermaid-theme: dark; /*or base, dark, forest, neutral, night */
     --mermaid-sequence-numbers: off; /* or "on", see https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequencenumbers*/
     --mermaid-flowchart-curve: basis /* "linear" or "basis", see https://github.com/typora/typora-issues/issues/1632*/;
-
-
 }
 
 @include-when-export url(http://fonts.googleapis.com/css?family=Roboto+Mono:400italic,700italic,700,400&subset=latin,latin-ext);
@@ -379,6 +377,7 @@ tt {
     background-color: #073642; /* 替换为想要的颜色值，如浅蓝色 */
       /* 可选：添加圆角 */
 }
+
 .md-rawblock-tooltip {
   /* pointer-events: none; */
   background: #073642 !important;
@@ -475,11 +474,13 @@ footer {
   background-color: #073642;
   color: rgba(233, 237, 237, 0.5);
 }
+
 .cm-s-inner .CodeMirror-gutters {
   background: #073642;
   color: rgb(83,127,126);
   border: none;
 }
+
 .cm-s-inner .CodeMirror-guttermarker, .cm-s-inner .CodeMirror-guttermarker-subtle, .cm-s-inner .CodeMirror-linenumber { color: rgb(83,127,126); }
 .cm-s-inner .CodeMirror-cursor { border-left: 1px solid #f8f8f0; }
 .cm-s-inner div.CodeMirror-selected { background: rgba(255, 255, 255, 0.15); }
@@ -511,6 +512,7 @@ footer {
   color: rgba(255, 255, 255, 1.0);
   background-color: #EC5F67;
 }
+
 .cm-s-inner .CodeMirror-matchingbracket {
   text-decoration: underline;
   color: white !important;

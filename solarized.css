@@ -8,8 +8,6 @@
     --item-hover-text-color: #93a1a1;
     --mermaid-sequence-numbers: off; /* or "on", see https://mermaid-js.github.io/mermaid/#/sequenceDiagram?id=sequencenumbers*/
     --mermaid-flowchart-curve: basis /* "linear" or "basis", see https://github.com/typora/typora-issues/issues/1632*/;
-
-
 }
 
 @include-when-export url(http://fonts.googleapis.com/css?family=Roboto+Mono:400italic,700italic,700,400&subset=latin,latin-ext);
@@ -369,6 +367,7 @@ tt {
     background-color: #eee8d5; /* 替换为想要的颜色值，如浅蓝色 */
       /* 可选：添加圆角 */
 }
+
 .md-rawblock-tooltip {
   /* pointer-events: none; */
   background: #eee8d5 !important;
@@ -472,6 +471,7 @@ footer {
   background: #f1f3f5;         /* 原#073642 */
   color: #868e96;              /* 原rgb(83,127,126) */
 }
+
 .cm-s-inner .CodeMirror-guttermarker, 
 .cm-s-inner .CodeMirror-guttermarker-subtle, 
 .cm-s-inner .CodeMirror-linenumber { 
@@ -487,14 +487,17 @@ footer {
 .cm-s-inner div.CodeMirror-selected { 
   background: rgba(33, 150, 243, 0.15); /* 原rgba(255,255,255,0.15) */ 
 }
+
 .cm-s-inner.CodeMirror-focused div.CodeMirror-selected { 
   background: rgba(33, 150, 243, 0.10); /* 原rgba(255,255,255,0.10) */ 
 }
+
 .cm-s-inner .CodeMirror-line::selection, 
 .cm-s-inner .CodeMirror-line > span::selection, 
 .cm-s-inner .CodeMirror-line > span > span::selection { 
   background: rgba(33, 150, 243, 0.10); /* 原rgba(255,255,255,0.10) */ 
 }
+
 .cm-s-inner .CodeMirror-line::-moz-selection, 
 .cm-s-inner .CodeMirror-line > span::-moz-selection, 
 .cm-s-inner .CodeMirror-line > span > span::-moz-selection { 
